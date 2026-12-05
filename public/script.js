@@ -1,4 +1,4 @@
-const socket = io("http://10.162.8.174:3000");
+const socket = io("https://student-video-connect.onrender.com");
 
 // HTML elements
 const studentName = document.getElementById("studentName");
