@@ -58,7 +58,7 @@ if (!isset($_SESSION['student_id'])) {
 
 <a href="dashboard.php">Back to Dashboard</a>
 
-<script src="http://localhost:3000/socket.io/socket.io.js"></script>
+<script src="https://student-video-connect.onrender.com/socket.io/socket.io.js"></script>
 <script src="chat.js.php"></script>
 </body>
 </html>

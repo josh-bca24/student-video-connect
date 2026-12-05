@@ -103,7 +103,7 @@
 
 </div>
 
-<script src="http://localhost:3000/socket.io/socket.io.js"></script>
+<script src="https://student-video-connect.onrender.com/socket.io/socket.io.js"></script>
 
 <script src="script.js"></script>
 

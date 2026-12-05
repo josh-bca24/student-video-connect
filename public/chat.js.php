@@ -9,7 +9,7 @@ if (!isset($_SESSION['student_id'])) {
 }
 ?>
 
-const socket = io("http://localhost:3000");
+const socket = io("https://student-video-connect.onrender.com");
 
 const studentName = <?php
 echo json_encode($_SESSION['student_name']);
